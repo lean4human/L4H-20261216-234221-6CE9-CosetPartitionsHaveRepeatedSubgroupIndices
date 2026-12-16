@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234221-6CE9-CosetPartitionsHaveRepeatedSubgroupIndices",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2e64c79ee603aa19018e9b24fec06695399ca667f4d2b44363e86c0aaa9fb991",
+      "source": {
+        "revision": "9ccc364e4846f227e246942db2ded6d26266e645",
+        "path": "README.md",
+        "sha256": "4cb944ec40798b44cb91d1c536676974076e111c1b9548a22268a0a7f1f64bac",
+        "authors": [
+          "Marcel Herzog",
+          "Jochanan Schönheim"
+        ],
+        "locator": "Research Problem No. 9, page 150, as restated in Sun's Section 1, preprint page 2, in the paragraph headed Herzog–Schönheim Conjecture.",
+        "prior_credit": "Herzog and Schönheim posed the conjecture in 1974. Korec and Znám reduce it to finite groups. Sun handles subnormal subgroups, Margolis and Schnabel handle groups of order less than 1440, and Garonzi and Margolis handle symmetric and simple groups."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be any group. If $k\\ge 2$ left cosets $a_1H_1,\\ldots,a_kH_k$ give an exact partition of $G$, then the subgroup indices $[G:H_1],\\ldots,[G:H_k]$ cannot be pairwise distinct.",
+          "title": "Herzog–Schönheim conjecture on repeated subgroup indices in coset partitions",
+          "value": "The target allows any ambient group and uses the cardinality of the set of left cosets as the subgroup index. The finite exact partition condition ensures that each index is finite."
+        },
+        "zh": {
+          "statement": "设 $G$ 为任意群。若 $k\\ge 2$ 个左陪集 $a_1H_1,\\ldots,a_kH_k$ 给出 $G$ 的精确划分，则子群指数 $[G:H_1],\\ldots,[G:H_k]$ 不可能两两不同。",
+          "title": "Herzog–Schönheim 关于陪集划分中子群指数重复的猜想",
+          "value": "命题允许任意环境群，用左陪集集合的基数表示子群指数。有限精确划分的条件确保各个指数均为有限。"
+        }
+      }
+    }
+  }
 }
